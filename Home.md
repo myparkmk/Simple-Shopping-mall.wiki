@@ -19,7 +19,7 @@
 
 [고객센터](https://github.com/myparkmk/Project3/wiki/%EA%B3%A0%EA%B0%9D%EC%84%BC%ED%84%B0)
 
-마이페이지
+[마이페이지](https://github.com/myparkmk/Project3/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 SNS 공유 기능
 
