@@ -7,7 +7,7 @@
 
 메인페이지
 
-공연 리스트
+[공연 리스트](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 예약기능
 
