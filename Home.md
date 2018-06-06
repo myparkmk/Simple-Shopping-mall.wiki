@@ -9,7 +9,7 @@
 
 공연 리스트
 
-[예약기능](https://github.com/myparkmk/Project3/wiki/%EC%98%88%EC%95%BD%EA%B8%B0%EB%8A%A5)
+예약기능
 
 공연팀 등록/수정
 
@@ -21,6 +21,5 @@
 
 [마이페이지](https://github.com/myparkmk/Project3/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
 
-SNS 공유 기능
-
+[SNS 공유 기능](https://github.com/myparkmk/Project3/wiki/SNS-%EA%B3%B5%EC%9C%A0-%EA%B8%B0%EB%8A%A5)
 
