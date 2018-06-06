@@ -19,5 +19,5 @@
 
 마이페이지
 
-공연팀 관리
+[공연팀 관리](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0%ED%8C%80-%EA%B4%80%EB%A6%AC)
 
