@@ -12,7 +12,7 @@
 
 [예약기능](https://github.com/myparkmk/Project3/wiki/%EC%98%88%EC%95%BD%EA%B8%B0%EB%8A%A5)
 
-공연팀 등록/수정
+[공연팀 등록/수정](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0-%ED%8C%80-%EB%93%B1%EB%A1%9D-%EC%88%98%EC%A0%95)
 
 [공연팀 관리](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0%ED%8C%80-%EA%B4%80%EB%A6%AC)
 
