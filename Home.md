@@ -9,7 +9,7 @@
 
 [공연 리스트](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
-예약기능
+[예약기능](https://github.com/myparkmk/Project3/wiki/%EC%98%88%EC%95%BD%EA%B8%B0%EB%8A%A5)
 
 공연팀 등록/수정
 
