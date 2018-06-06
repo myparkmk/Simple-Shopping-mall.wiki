@@ -9,6 +9,5 @@ sns는 LINKES 홈페이지에 열지않고 새로운 창을 띄우기 위해 win
 ex> window.open(snsArray[sns]);
 
 또한 각 이미지에 링크를 입력하기 위해 href 링크를 사용하여 이미지 클릭시 링크로 이동하도록 구현하였습니다.
-ex>  href="javascript:toSNS('twitter','공유제목!','http://localhost:3000')" title="트위터로 가져가기"><img src="/images/twitter.png">
 
 메인페이지, 공연상세페이지에 공유기능을 삽입하였습니다.
