@@ -13,7 +13,7 @@
 
 공연팀 등록/수정
 
-공연 등록
+[공연 등록](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0-%EB%93%B1%EB%A1%9D)
 
 고객센터
 
