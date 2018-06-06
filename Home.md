@@ -15,7 +15,7 @@
 
 [공연 등록](https://github.com/myparkmk/Project3/wiki/%EA%B3%B5%EC%97%B0-%EB%93%B1%EB%A1%9D)
 
-고객센터
+[고객센터](https://github.com/myparkmk/Project3/wiki/%EA%B3%A0%EA%B0%9D%EC%84%BC%ED%84%B0)
 
 마이페이지
 
